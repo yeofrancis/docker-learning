@@ -38,7 +38,8 @@ Redis runs as an internal service
 Docker Compose provides automatic service discovery
 
 The Flask container connects to Redis using the hostname:
-``` redis
+```
+redis
 ```
 
 What I Built
